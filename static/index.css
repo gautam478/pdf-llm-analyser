@@ -1,0 +1,64 @@
+body {
+  background-color: lightgray;
+  font-family: 'Poppins', sans-serif;
+}
+
+#heading {
+  font-family: 'Inter', sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 10px 0 10px 0;
+}
+
+#choose::file-selector-button{
+  background: rgb(166, 166, 166);
+  color: #2d3a1f;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); */
+  transition: all 0.2s ease;
+}
+
+#choose::file-selector-button:hover {
+  background: rgb(150, 150, 150);
+}
+
+#analyse {
+  background: rgb(166, 166, 166);
+  color: #2d3a1f;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  /* box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); */
+  transition: all 0.2s ease;
+}
+
+#analyse:hover {
+  background: rgb(150, 150, 150);
+}
+
+#report {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#report pre {
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+#top-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
